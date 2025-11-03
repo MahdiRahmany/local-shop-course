@@ -1,0 +1,22 @@
+@font-face {
+  font-family: "VazirMed";
+  src: url("/fonts/Vazirmatn-Medium.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --color-nav: #f8f9fa;
+  --color-navBorder: #ddd;
+  --font-vazirMed: "VazirMed", sans-serif;
+  --color-footer: #f1f1f1;
+  --color-home: #0d6efd;
+  --color-white: #fff;
+  --color-cartProduct: #e5e5e5;
+  --color-secondary: #666;
+  --color-primary: #555;
+  --color-cardSpan: #0d6efd;
+  --color-detail: #198754;
+}
+
+@import "tailwindcss";
